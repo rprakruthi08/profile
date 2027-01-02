@@ -7,10 +7,19 @@ const _inter = Inter({ subsets: ["latin"] })
 const _jetbrainsMono = JetBrains_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Prakruthi | Portfolio",
+  title: "Prakruthi R — AI/ML Engineer",
   description:
-    "Creative Full Stack Developer specializing in building exceptional digital experiences with modern technologies.",
-  // keywords: ["developer", "portfolio", "full stack", "react", "next.js", "typescript"],
+    "AI/ML Engineer at Rudra Info Solutions working on RAG systems, LLMs, Generative AI, and Python automation.",
+  keywords: [
+    "Prakruthi R",
+    "AI/ML Engineer",
+    "Generative AI",
+    "RAG",
+    "LLM",
+    "Python",
+    "LangChain",
+    "C",
+  ],
 }
 
 export const viewport = {
@@ -24,10 +33,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <body className={`font-sans antialiased`}>
-        {children}
-        
-      </body>
+      <body className="font-sans antialiased">{children}</body>
     </html>
   )
 }
