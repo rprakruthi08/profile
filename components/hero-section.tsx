@@ -46,12 +46,12 @@ export function HeroSection() {
         </motion.div>
 
         <motion.div
-          className="relative mx-auto flex w-full max-w-[380px] items-center justify-center lg:mx-0 lg:justify-self-end"
+          className="relative mx-auto flex w-full max-w-[300px] items-center justify-center sm:max-w-[360px] lg:mx-0 lg:max-w-[380px] lg:justify-self-end"
           initial={{ opacity: 0, scale: 0.92 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.7, delay: 0.1 }}
         >
-          <div className="relative aspect-square w-full max-w-[340px]">
+          <div className="relative aspect-square w-full max-w-[230px] sm:max-w-[300px] lg:max-w-[340px]">
             {/* Soft radial teal glow */}
             <motion.div
               className="absolute inset-0 rounded-full bg-primary/20 blur-3xl"
@@ -60,7 +60,7 @@ export function HeroSection() {
             />
             {/* Inner rotating ring */}
             <motion.div
-              className="absolute -inset-4 rounded-full border border-primary/30"
+              className="absolute -inset-3 rounded-full border border-primary/30 sm:-inset-4"
               animate={{ rotate: 360 }}
               transition={{
                 duration: 24,
@@ -70,7 +70,7 @@ export function HeroSection() {
             />
             {/* Outer counter-rotating ring */}
             <motion.div
-              className="absolute -inset-8 rounded-full border border-primary/20"
+              className="absolute -inset-6 rounded-full border border-primary/20 sm:-inset-8"
               animate={{ rotate: -360 }}
               transition={{
                 duration: 34,
@@ -81,7 +81,7 @@ export function HeroSection() {
             {/* Circular illustrated portrait (no floating skill badges) */}
             <div className="relative aspect-square overflow-hidden rounded-full border-4 border-primary/50 bg-card shadow-2xl">
               <img
-                src="./hero.png"
+                src="./hero.jpg"
                 alt="Prakruthi R workspace illustration"
                 className="h-full w-full object-cover"
               />
